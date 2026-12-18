@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Use TanStack Start file routes and AI Elements chat foundations; this preserves routing and accessible chat composition.
+- Keep all browser persistence in `src/lib/almacenamiento.ts`; this isolates the first-stage local storage for a later Cloud migration.
+- Keep model configuration, educational knowledge and safety rules in separate client-safe library modules; this makes the pending server integration reusable and independently testable.
+- This first stage is frontend-only: never present local responses as model-generated text or fabricate usage, prices, sign-in or delivery success.
