@@ -8,5 +8,7 @@
 
 ## Pendiente de conexión en una siguiente etapa
 - [ ] Conectar Lovable Cloud para cuentas y conversaciones sincronizadas.
-- [ ] Conectar OpenRouter con secreto, precios comprobados, streaming, herramientas y uso real.
+- [x] Conectar OpenRouter con secreto, precios comprobados, herramientas y uso real.
+- [ ] Ejecutar `npm run evaluar` con una clave real y completar las notas de la bitácora.
+- [ ] Mostrar la respuesta en tiempo real (streaming).
 - [ ] Reemplazar contactos de ejemplo y verificar las fuentes originales y las políticas de los proveedores.

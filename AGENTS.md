@@ -33,4 +33,5 @@ use the editor.
 - Use TanStack Start file routes and AI Elements chat foundations; this preserves routing and accessible chat composition.
 - Keep all browser persistence in `src/lib/almacenamiento.ts`; this isolates the first-stage local storage for a later Cloud migration.
 - Keep model configuration, educational knowledge and safety rules in separate client-safe library modules; this makes the pending server integration reusable and independently testable.
-- This first stage is frontend-only: never present local responses as model-generated text or fabricate usage, prices, sign-in or delivery success.
+- Call OpenRouter only from `src/lib/ia.server.ts`, with the user's own key read on the server; this keeps the key out of browser code.
+- Never present local responses as model-generated text or fabricate usage, prices, sign-in or delivery success.

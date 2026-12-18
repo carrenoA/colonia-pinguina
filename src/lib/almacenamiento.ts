@@ -1,6 +1,7 @@
 import { maskPII, type TipoDerivacion } from './seguridad';
-import type { ModeloId } from './modelos';
-export type Mensaje = { id: string; rol: 'user' | 'assistant'; texto: string; modelo: ModeloId; fuentes: string[]; regla: string; derivacion: { tipo: TipoDerivacion; motivo: string } | null };
+import type { ModeloId, Uso } from './modelos';
+import type { Origen } from './ia';
+export type Mensaje = { id: string; rol: 'user' | 'assistant'; texto: string; modelo: ModeloId; fuentes: string[]; regla: string; derivacion: { tipo: TipoDerivacion; motivo: string } | null; origen?: Origen; uso?: Uso | null; ms?: number | null; error?: boolean };
 export type Chat = { id: string; titulo: string; mensajes: Mensaje[]; fecha: string };
 export type Solicitud = { fecha: string; motivo: string; tipo: TipoDerivacion; resumen: string };
 const CLAVE = 'colonia-pinguina:v1';
